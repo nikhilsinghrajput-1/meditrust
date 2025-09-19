@@ -4,6 +4,19 @@ import { cn } from '@/lib/utils';
 import { Toaster } from '@/components/ui/toaster';
 import Header from '@/components/layout/header';
 import Footer from '@/components/layout/footer';
+import { Inter as FontSans } from "next/font/google"
+import { Manrope as FontHeading } from "next/font/google"
+
+const fontSans = FontSans({
+  subsets: ["latin"],
+  variable: "--font-sans",
+})
+
+const fontHeading = FontHeading({
+  subsets: ["latin"],
+  variable: "--font-heading",
+  weight: ['500','600','700', '800']
+})
 
 export const metadata: Metadata = {
   title: 'MediTrust Digital | Exceptional Care You Can Trust',
@@ -18,17 +31,11 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className="scroll-smooth">
-      <head>
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-        <link
-          href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Source+Sans+Pro:wght@400;600&display=swap"
-          rel="stylesheet"
-        />
-      </head>
       <body
         className={cn(
-          'min-h-screen bg-background font-body antialiased'
+          "min-h-screen bg-background font-sans antialiased",
+          fontSans.variable,
+          fontHeading.variable
         )}
       >
         <Header />
