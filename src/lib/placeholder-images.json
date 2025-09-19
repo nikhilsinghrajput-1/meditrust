@@ -1,3 +1,88 @@
 {
-  "placeholderImages": []
+  "placeholderImages": {
+    "heroTeam": {
+      "id": "hero-team",
+      "description": "A diverse team of medical professionals in a modern healthcare facility.",
+      "imageUrl": "https://picsum.photos/seed/med-team/1200/800",
+      "imageHint": "medical team"
+    },
+    "doctor1": {
+      "id": "doctor1",
+      "description": "Professional headshot of Dr. Emily Carter.",
+      "imageUrl": "https://picsum.photos/seed/doctor1/400/400",
+      "imageHint": "woman doctor"
+    },
+    "doctor2": {
+      "id": "doctor2",
+      "description": "Professional headshot of Dr. Ben Hanson.",
+      "imageUrl": "https://picsum.photos/seed/doctor2/400/400",
+      "imageHint": "man doctor"
+    },
+    "doctor3": {
+      "id": "doctor3",
+      "description": "Professional headshot of Dr. Olivia Chen.",
+      "imageUrl": "https://picsum.photos/seed/doctor3/400/400",
+      "imageHint": "asian doctor"
+    },
+    "doctor4": {
+      "id": "doctor4",
+      "description": "Professional headshot of Dr. Marcus Reid.",
+      "imageUrl": "https://picsum.photos/seed/doctor4/400/400",
+      "imageHint": "black doctor"
+    },
+    "doctor5": {
+      "id": "doctor5",
+      "description": "Professional headshot of Dr. Sofia Garcia.",
+      "imageUrl": "https://picsum.photos/seed/doctor5/400/400",
+      "imageHint": "latina doctor"
+    },
+    "doctor6": {
+      "id": "doctor6",
+      "description": "Professional headshot of Dr. James Wilson.",
+      "imageUrl": "https://picsum.photos/seed/doctor6/400/400",
+      "imageHint": "senior doctor"
+    },
+    "facility": {
+      "id": "facility",
+      "description": "A modern and clean hospital interior or exterior.",
+      "imageUrl": "https://picsum.photos/seed/facility/1200/600",
+      "imageHint": "hospital interior"
+    },
+    "symptomChecker": {
+      "id": "symptom-checker",
+      "description": "Illustration for AI symptom checker.",
+      "imageUrl": "https://picsum.photos/seed/symptomai/600/400",
+      "imageHint": "health technology"
+    },
+    "smartBooking": {
+      "id": "smart-booking",
+      "description": "Illustration for smart appointment booking.",
+      "imageUrl": "https://picsum.photos/seed/bookingai/600/400",
+      "imageHint": "calendar schedule"
+    },
+    "insuranceAetna": {
+      "id": "insurance-aetna",
+      "description": "Aetna insurance logo",
+      "imageUrl": "https://picsum.photos/seed/aetna/200/100",
+      "imageHint": "Aetna logo"
+    },
+    "insuranceCigna": {
+      "id": "insurance-cigna",
+      "description": "Cigna insurance logo",
+      "imageUrl": "https://picsum.photos/seed/cigna/200/100",
+      "imageHint": "Cigna logo"
+    },
+    "insuranceUhc": {
+      "id": "insurance-uhc",
+      "description": "United Healthcare insurance logo",
+      "imageUrl": "https://picsum.photos/seed/uhc/200/100",
+      "imageHint": "United Healthcare logo"
+    },
+    "insuranceBcbs": {
+      "id": "insurance-bcbs",
+      "description": "Blue Cross Blue Shield insurance logo",
+      "imageUrl": "https://picsum.photos/seed/bcbs/200/100",
+      "imageHint": "BCBS logo"
+    }
+  }
 }
