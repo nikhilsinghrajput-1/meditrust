@@ -1,7 +1,7 @@
 'use client';
 
 import Link from 'next/link';
-import { Menu, X } from 'lucide-react';
+import { Menu, SirenIcon, X } from 'lucide-react';
 import { useState } from 'react';
 import { Button } from '@/components/ui/button';
 import Logo from '@/components/logo';
@@ -17,7 +17,6 @@ const navLinks = [
   { href: '/doctors', label: 'Find a Doctor' },
   { href: '/#ai-features', label: 'AI Tools' },
   { href: '/#insurance', label: 'Insurance' },
-  { href: '/book-appointment', label: 'Book Now' },
 ];
 
 export default function Header() {
@@ -44,8 +43,11 @@ export default function Header() {
           ))}
         </nav>
         <div className="flex flex-1 items-center justify-end gap-4">
+           <Button asChild className='hidden sm:flex'>
+              <Link href="/book-appointment">Book Now</Link>
+            </Button>
           <Button variant="destructive" asChild>
-            <Link href="/#emergency">
+            <Link href="#">
               <SirenIcon className="mr-2 h-4 w-4" />
               EMERGENCY
             </Link>
@@ -69,7 +71,7 @@ export default function Header() {
                 </Link>
               </SheetHeader>
               <div className="mt-8 flex flex-col gap-4">
-                {navLinks.map((link) => (
+                {[...navLinks, {href: '/book-appointment', label: 'Book Now'}].map((link) => (
                   <Link
                     key={link.href}
                     href={link.href}
@@ -85,29 +87,5 @@ export default function Header() {
         </div>
       </div>
     </header>
-  );
-}
-
-function SirenIcon(props: React.SVGProps<SVGSVGElement>) {
-  return (
-    <svg
-      {...props}
-      xmlns="http://www.w3.org/2000/svg"
-      width="24"
-      height="24"
-      viewBox="0 0 24 24"
-      fill="none"
-      stroke="currentColor"
-      strokeWidth="2"
-      strokeLinecap="round"
-      strokeLinejoin="round"
-    >
-      <path d="M7 18v-6a5 5 0 0 1 10 0v6" />
-      <path d="M5 18h14" />
-      <path d="M12 18v-6" />
-      <path d="M12 6V3" />
-      <path d="m5 6 3-3" />
-      <path d="m19 6-3-3" />
-    </svg>
   );
 }
