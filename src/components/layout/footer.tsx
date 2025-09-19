@@ -7,7 +7,7 @@ const footerLinks = {
     { href: '#', label: 'About Us' },
     { href: '#', label: 'Careers' },
     { href: '#', label: 'Press' },
-    { href: '/#insurance', label: 'Insurance Partners' },
+    { href: '/insurance', label: 'Insurance Partners' },
   ],
   patients: [
     { href: '/doctors', label: 'Find a Doctor' },
