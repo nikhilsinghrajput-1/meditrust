@@ -8,9 +8,9 @@ export default function HeroSection() {
     <section className="w-full relative">
        <div className="absolute inset-0 h-[600px] lg:h-[700px] xl:h-[800px] -z-10">
          <Image
-            src={placeholderImages.heroTeam.imageUrl}
+            src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=1200&q=80"
             alt="A diverse team of medical professionals smiling and collaborating in a modern, well-lit healthcare facility, representing trust and expertise."
-            data-ai-hint={placeholderImages.heroTeam.imageHint}
+            data-ai-hint="medical team"
             fill
             className="object-cover object-top"
             priority
