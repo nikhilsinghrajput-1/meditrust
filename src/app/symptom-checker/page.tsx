@@ -1,6 +1,7 @@
 'use client';
 
-import { useFormState, useFormStatus } from 'react-dom';
+import { useActionState, useEffect } from 'react';
+import { useFormStatus } from 'react-dom';
 import { getSymptomAnalysis } from './actions';
 import { Button } from '@/components/ui/button';
 import {
@@ -15,7 +16,6 @@ import { Label } from '@/components/ui/label';
 import { Textarea } from '@/components/ui/textarea';
 import { Alert, AlertDescription, AlertTitle } from '@/components/ui/alert';
 import { HeartPulse, Loader2, ShieldAlert } from 'lucide-react';
-import { useEffect } from 'react';
 import { useToast } from '@/hooks/use-toast';
 import { Badge } from '@/components/ui/badge';
 
@@ -38,7 +38,7 @@ function SubmitButton() {
 export default function SymptomCheckerPage() {
   const { toast } = useToast();
   const initialState = { analysis: null, error: null };
-  const [state, formAction] = useFormState(getSymptomAnalysis, initialState);
+  const [state, formAction] = useActionState(getSymptomAnalysis, initialState);
 
   useEffect(() => {
     if (state.error) {

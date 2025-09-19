@@ -1,6 +1,7 @@
 'use client';
 
-import { useFormState, useFormStatus } from 'react-dom';
+import { useActionState, useEffect } from 'react';
+import { useFormStatus } from 'react-dom';
 import { getBookingSuggestion } from './actions';
 import { Button } from '@/components/ui/button';
 import {
@@ -16,7 +17,6 @@ import { Textarea } from '@/components/ui/textarea';
 import { Checkbox } from '@/components/ui/checkbox';
 import { Alert, AlertDescription, AlertTitle } from '@/components/ui/alert';
 import { Lightbulb, Loader2, PartyPopper } from 'lucide-react';
-import { useEffect } from 'react';
 import { useToast } from '@/hooks/use-toast';
 
 const availableDoctors = ['Any Available', 'Dr. Emily Carter', 'Dr. Ben Hanson', 'Dr. Olivia Chen'];
@@ -42,7 +42,7 @@ function SubmitButton() {
 export default function BookAppointmentPage() {
   const { toast } = useToast();
   const initialState = { suggestion: null, error: null };
-  const [state, formAction] = useFormState(getBookingSuggestion, initialState);
+  const [state, formAction] = useActionState(getBookingSuggestion, initialState);
 
   useEffect(() => {
     if (state.error) {
